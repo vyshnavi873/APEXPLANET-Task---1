@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Personal Webpage</title>
+
+    <!-- CSS Styling -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: #6a5acd;
+            color: white;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: white;
+            margin: 30px auto;
+            padding: 25px;
+            width: 80%;
+            max-width: 600px;
+            border-radius: 10px;
+        }
+
+          img {
+    width: 260px;
+    height: 170px;
+    border-radius: 5px;
+    object-fit: cover;
+}
+        a {
+            color: #6a5acd;
+            text-decoration: none;
+        }
+
+        button {
+            background-color: #6a5acd;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #483d8b;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- STEP 1: HTML Structure -->
+
+    <header>
+        <h1>Welcome to My Webpage</h1>
+        <p>Internship Task - HTML, CSS & JavaScript</p>
+    </header>
+
+    <div class="container">
+
+        <h2>About Me</h2>
+              <p>
+            Hello! My name is Vyshnavi learning web development. 
+                 This webpage is created to understand the fundamental concepts of HTML, CSS, and JavaScript.
+        </p>
+
+
+            <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=260&h=170&fit=crop" alt="HTML Code Image">
+        <div class="links">
+
+        <h2>My Skills</h2>
+
+        <p>HTML | CSS | JavaScript | Python</p
+
+        <p>
+                            <h2>My Links</h2>
+                           <a href="https://www.linkedin.com/in/vyshnavi-vyshnavi-27004939a" target="_blank">
+               Visit My  LinkedIn Profile
+            </a>
+            |
+            <a href="https://github.com/vyshnavi873" target="_blank">
+               Visit My  GitHub Profile
+            </a>
+        </p>
+
+        <!-- STEP 3: JavaScript Interaction -->
+
+        <button onclick="showMessage()">
+            Click Me!
+        </button>
+
+    </div>
+
+    <footer>
+        <p>Thank You for Visiting My Webpage!</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        function showMessage() {
+            alert("Hello! Welcome to my webpage.");
+        }
+    </script>
+
+</body>
+</html>
